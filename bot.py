@@ -20,7 +20,7 @@ from telegram.ext import (
 
 # ------------------- Настройки -------------------
 CRYPTO_PAY_TOKEN = "474508:AAVv9i7aPAhzNyIJNzeYhHJZYDUdothUbv3"
-PAY_AMOUNT = 0.01
+PAY_AMOUNT = 5
 PAY_CURRENCY = "USDT"
 ACCESS_HOURS = 24
 BOT_TOKEN = "8217741357:AAEV__9RnBI_vPE5F1MigA2hyt1uG0ElCoE"

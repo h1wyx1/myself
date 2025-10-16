@@ -628,9 +628,6 @@ def main():
     app.add_handler(MessageHandler(filters.TEXT & ~filters.COMMAND, text_handler))
     print("Бот запущен.")
     app.run_polling()
-    
-    loop = asyncio.get_event_loop()
-    loop.create_task(subscription_watcher(app))
 
 if __name__ == "__main__":
     main()
